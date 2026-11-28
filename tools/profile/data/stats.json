@@ -5,15 +5,15 @@
   "prs": 903,
   "prs_merged": 765,
   "stars": 286,
-  "forks": 69,
+  "forks": 70,
   "repo_count": 109,
   "languages": {
     "PHP": 23939894,
-    "HTML": 18272769,
-    "JavaScript": 4171905,
+    "HTML": 18581437,
+    "JavaScript": 4172107,
     "Blade": 584922,
     "Vue": 413913,
-    "Go": 277486,
+    "Go": 286831,
     "TypeScript": 214105,
     "CSS": 159418,
     "Rust": 138202,
@@ -22,7 +22,7 @@
     "Ruby": 84382,
     "Swift": 69045,
     "Shell": 38798,
-    "templ": 23185,
+    "templ": 23694,
     "Handlebars": 20060,
     "Dart": 19892,
     "C++": 16825,
@@ -37,9 +37,9 @@
     "Procfile": 86
   },
   "year": 2026,
-  "contributions_year": 794,
-  "contributions_all": 2224,
-  "streak_current": 5,
+  "contributions_year": 802,
+  "contributions_all": 2232,
+  "streak_current": 6,
   "streak_longest": 12,
   "project_stars": {
     "OCA/connector-shopify": 6,
@@ -49,5 +49,5 @@
     "sawirricardo/laravel-whatsapp": 18,
     "sawirricardo/ehrcli": 0
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }
