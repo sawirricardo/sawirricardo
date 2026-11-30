@@ -9,11 +9,11 @@
   "repo_count": 109,
   "languages": {
     "PHP": 23939894,
-    "HTML": 18581437,
+    "HTML": 19122057,
     "JavaScript": 4172107,
     "Blade": 584922,
     "Vue": 413913,
-    "Go": 286831,
+    "Go": 286849,
     "TypeScript": 214105,
     "CSS": 159418,
     "Rust": 138202,
@@ -37,9 +37,9 @@
     "Procfile": 86
   },
   "year": 2026,
-  "contributions_year": 804,
-  "contributions_all": 2234,
-  "streak_current": 6,
+  "contributions_year": 807,
+  "contributions_all": 2237,
+  "streak_current": 1,
   "streak_longest": 12,
   "project_stars": {
     "OCA/connector-shopify": 6,
@@ -49,5 +49,5 @@
     "sawirricardo/laravel-whatsapp": 18,
     "sawirricardo/ehrcli": 0
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
